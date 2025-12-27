@@ -1,0 +1,24 @@
+<h2><%= title %></h2>
+
+<form action="<%= action %>" method="post">
+  <label>Name</label>
+  <input type="text" name="name" value="<%= person.name || '' %>" required />
+
+  <label>Age</label>
+  <input type="number" name="age" value="<%= person.age || '' %>" />
+
+  <label>Gender</label>
+  <select name="gender">
+    <option value="Male" <%= person.gender === 'Male' ? 'selected' : '' %>>Male</option>
+    <option value="Female" <%= person.gender === 'Female' ? 'selected' : '' %>>Female</option>
+    <option value="Other" <%= (!person.gender || person.gender === 'Other') ? 'selected' : '' %>>Other</option>
+  </select>
+
+  <label>Mobile</label>
+  <input type="text" name="mobile" value="<%= person.mobile || '' %>" />
+
+  <div class="form-actions">
+    <button type="submit">Save</button>
+    <a class="btn" href="/person">Cancel</a>
+  </div>
+</form>

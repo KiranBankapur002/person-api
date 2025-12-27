@@ -1,0 +1,32 @@
+<div class="top-actions">
+  <a class="btn" href="/person/new">Create New Person</a>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Gender</th>
+      <th>Mobile</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% if (people.length === 0) { %>
+      <tr><td colspan="5">No people found.</td></tr>
+    <% } %>
+    <% people.forEach(function(p){ %>
+      <tr>
+        <td><%= p.name %></td>
+        <td><%= p.age %></td>
+        <td><%= p.gender %></td>
+        <td><%= p.mobile %></td>
+        <td>
+          <a href="/person/<%= p._id %>/edit">Edit</a> |
+          <a href="/person/<%= p._id %>/delete">Delete</a>
+        </td>
+      </tr>
+    <% }) %>
+  </tbody>
+</table>
