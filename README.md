@@ -27,7 +27,7 @@ npm run dev
 
 By default the app connects to `mongodb://127.0.0.1:27017/persondb`. To use a different DB set `MONGODB_URI` environment variable.
 
-Upload to GitHub
+
 
 1. Initialize repo and push (example):
 
@@ -40,4 +40,3 @@ git remote add origin https://github.com/<your-user>/<your-repo>.git
 git push -u origin main
 ```
 
-Then share the GitHub repository link as requested.
